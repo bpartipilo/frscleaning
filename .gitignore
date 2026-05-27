@@ -1,0 +1,2 @@
+# Environment variables (contains DB passwords)
+.env
